@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinheria Agnello | Produto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <nav class="top-nav" aria-label="Principal">
+          <div class="container nav-row">
+            <a class="brand" href="index.html"><span class="brand-mark">VA</span><span>Vinheria Agnello</span></a>
+            <div class="nav-links">
+              <a href="wines.html">Vinhos</a>
+              <a href="cart.html">Sacola</a>
+            </div>
+            <div class="nav-tools">
+              <a class="icon-link" href="cart.html" aria-label="Ver sacola">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+              </a>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main id="main" class="page-main">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="wines.html">Vinhos</a></li>
+              <li><span aria-current="page">Produto</span></li>
+            </ol>
+          </nav>
+
+          <div class="product-layout">
+            <section class="product-gallery">
+              <input type="radio" name="gallery" id="gallery-1" class="gallery-input" checked />
+              <input type="radio" name="gallery" id="gallery-2" class="gallery-input" />
+
+              <div class="product-thumbs">
+                <label for="gallery-1" class="product-thumb"><img src="assets/wine-cabernet.png" alt="Thumb 1" /></label>
+                <label for="gallery-2" class="product-thumb"><img src="assets/wine-cabernet.png" alt="Thumb 2" /></label>
+              </div>
+              <div class="product-stage">
+                <img class="product-stage__image product-stage__image--1" src="assets/wine-cabernet.png" alt="Vinho" />
+                <img class="product-stage__image product-stage__image--2" src="assets/wine-cabernet.png" alt="Vinho Tras" />
+              </div>
+            </section>
+
+            <section class="product-copy">
+              <h1 class="product-title">Carregando...</h1>
+              <div class="rating">
+                <span class="stars"></span>
+                <span class="rating__value"></span>
+              </div>
+              <div class="price-row">
+                <span class="price price--large">R$ 0,00</span>
+                <span class="price-original" style="display:none;"></span>
+                <span class="discount-badge" style="display:none;"></span>
+              </div>
+              <p class="product-copy__lead"></p>
+
+              <div class="meta-cards">
+                <div class="meta-card"><span>Uva</span><strong>-</strong></div>
+                <div class="meta-card"><span>Corpo</span><strong>-</strong></div>
+                <div class="meta-card"><span>Regiao</span><strong>-</strong></div>
+              </div>
+
+              <ul class="feature-list"></ul>
+
+              <div class="quantity-row">
+                <label class="quantity-shell">
+                  <span>Qtd.</span>
+                  <input type="number" value="1" min="1" max="10" />
+                </label>
+                <a class="button button--primary" href="#">Adicionar a sacola</a>
+              </div>
+            </section>
+          </div>
+
+          <section class="section">
+            <div class="section-header">
+              <h2 class="section-title">Voce tambem pode gostar</h2>
+            </div>
+            <div class="product-grid"></div>
+          </section>
+        </div>
+      </main>
+
+      <footer>
+        <section class="site-footer">
+          <div class="container"><div class="footer-bottom"><span>Vinheria Agnello &copy; 2026.</span></div></div>
+        </section>
+      </footer>
+    </div>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

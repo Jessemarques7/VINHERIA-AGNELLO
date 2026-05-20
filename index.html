@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinheria Agnello</title>
+    <meta name="description" content="Vinheria Agnello: curadoria de vinhos importados." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="banner-top">
+          <div class="container banner-top__inner">
+            <p>Cadastre-se e ganhe 10% OFF na sua primeira compra.</p>
+          </div>
+        </div>
+        <nav class="top-nav" aria-label="Principal">
+          <div class="container nav-row">
+            <a class="brand" href="index.html">
+              <span class="brand-mark">VA</span>
+              <span>Vinheria Agnello</span>
+            </a>
+            <div class="nav-links">
+              <a href="wines.html">Vinhos</a>
+              <a href="wines.html">Promocoes</a>
+              <a href="product.html">Guia</a>
+            </div>
+            <div class="nav-tools">
+              <form class="search-bar" action="wines.html" method="get">
+                <input id="site-search" type="search" name="q" placeholder="Buscar vinhos..." />
+              </form>
+              <a class="icon-link" href="cart.html" aria-label="Ver sacola">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+              </a>
+              <a class="icon-link" href="login.html" aria-label="Ver conta">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </a>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main id="main">
+        <section class="hero">
+          <img class="hero__image" src="assets/hero-wine.jpg" alt="Tacas de vinho sobre uma mesa sofisticada" width="1920" height="1080" />
+          <div class="hero__overlay"></div>
+          <div class="container hero__content">
+            <div class="hero__copy">
+              <h1 class="hero__title">Encontre o vinho ideal para sua ocasiao.</h1>
+              <p class="hero__text">Uma curadoria elegante para jantares, presentes, degustacoes e brindes memoraveis.</p>
+              <div class="hero__actions">
+                <a class="button button--primary" href="wines.html">Consulte nosso especialista</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-header section-header--center">
+              <h2 class="section-title">Lancamentos</h2>
+            </div>
+            <div class="product-grid"></div>
+            <div class="section-actions">
+              <a class="button button--outline" href="wines.html">Ver tudo</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--compact">
+          <div class="container">
+            <div class="section-header section-header--center">
+              <h2 class="section-title">Mais vendidos</h2>
+            </div>
+            <div class="product-grid"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <section class="site-footer">
+          <div class="container">
+            <div class="footer-bottom">
+              <span>Vinheria Agnello &copy; 2026. Todos os direitos reservados.</span>
+            </div>
+          </div>
+        </section>
+      </footer>
+    </div>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
